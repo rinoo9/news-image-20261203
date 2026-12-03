@@ -15,10 +15,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
-    shutil.copyfile(
-        os.path.join(HERE, "entry.png"),
-        os.path.join(out_dir, "entry.png"),
-    )
+    src = os.path.join(HERE, "entry.png")
+    dst = os.path.join(out_dir, "entry.png")
+    shutil.copyfile(src, dst)
+    # The copy must be exact: a partial write would break determinism.
+    if os.path.getsize(src) != os.path.getsize(dst):
+        raise SystemExit("entry.png copy incomplete")
 
 
 if __name__ == "__main__":
