@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Entry for make.fun news-image-20261203 (revision 2, 4 Dec 2026).
+"""Entry for make.fun news-image-20261203 (revision 3, 4 Dec 2026).
 
 Copies the front-page image (entry.png, shipped next to this file)
 to the output directory as entry.png. The image is the revised
-front page: same verified 3 December 2026 stories as v1, but every
-picture is a photographic image (Kim-Xi handshake hero, Buffett
-portrait, migrant boat, Kyiv night, UN headquarters, Indian
-Parliament) instead of v1's flat drawn panels.
+front page: same verified 3 December 2026 stories as v2, but three
+pictures are stronger press photographs — a tight Kim-Xi handshake
+hero (taller strip, faces large in frame), the UN Human Rights
+Council chamber for the Lebanon report, and the Lok Sabha chamber
+mid-vote for the India story — replacing v2's wide hero shot and
+the two static building exteriors. The migrant boat, Kyiv night
+and Buffett portrait are kept from v2.
 
 Standard library only, no network, fully deterministic: the bytes
 written are the bytes of the shipped image, so two runs are
